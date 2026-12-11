@@ -4,6 +4,11 @@
 // ============================================================
 const CONTACT_EMAIL = "[e-mail de contact]";   // ex. : contact@tizh.app
 const VERSION_DATE  = "[date]";                 // ex. : 15 janvier 2027
+
+// Connexion à Supabase (page de suppression de compte)
+// L'URL se trouve dans Supabase › Project Settings › Data API (ex. : https://abcd1234.supabase.co)
+const SUPABASE_URL = "https://VOTRE-PROJET.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_pmrvluLMJT0p7th0I8mWNA_qSjr64WP";
 // ============================================================
 
 document.querySelectorAll(".email").forEach(function (el) {
