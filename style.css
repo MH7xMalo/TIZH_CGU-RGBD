@@ -150,6 +150,49 @@ th { background: #f6eef2; color: var(--bordeaux); }
   border-radius: 4px;
 }
 
+.formulaire {
+  background: var(--carte);
+  border: 1px solid var(--bord);
+  border-radius: 12px;
+  padding: 20px;
+  margin: 16px 0;
+  max-width: 460px;
+}
+
+.formulaire label { display: block; font-weight: 600; font-size: 15px; margin: 12px 0 6px; }
+
+.formulaire input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 16px;
+  border: 1px solid var(--bord);
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+.formulaire input:focus { outline: 2px solid var(--framboise); border-color: transparent; }
+
+.formulaire button {
+  margin-top: 18px;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+.formulaire button:disabled { opacity: 0.6; cursor: wait; }
+
+.bouton.danger { background: #b3261e; }
+.bouton.danger:hover { background: #8c1d18; }
+.bouton.secondaire { background: #fff; color: var(--texte); border: 1px solid var(--bord); }
+
+.message { margin-top: 14px; font-size: 15px; }
+.message.erreur { color: #b3261e; }
+.message.succes { color: #1e7a3c; font-weight: 600; }
+
+.cache { display: none; }
+
 footer {
   border-top: 1px solid var(--bord);
   color: var(--gris);
