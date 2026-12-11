@@ -23,7 +23,7 @@
     <h1>Supprimer ton compte TIZH</h1>
     <p class="version">Application TIZH, éditée par Malo Hamieau et Antoine Baudoin.</p>
 
-    <p>Tu peux supprimer ton compte TIZH et les données qui y sont liées à tout moment, gratuitement. Trois possibilités :</p>
+    <p>Tu peux supprimer ton compte TIZH et les données qui y sont liées à tout moment, gratuitement. Deux possibilités :</p>
 
     <h2>1. Depuis l'application</h2>
     <ol>
@@ -44,6 +44,15 @@
         <label for="mdp">Mot de passe</label>
         <input id="mdp" type="password" autocomplete="current-password" required>
         <button type="submit" class="bouton" id="btn-connexion">Continuer</button>
+        <p class="lien-oubli"><a href="#" id="lien-oubli">Mot de passe oublié ?</a></p>
+      </form>
+
+      <form id="form-oubli" class="cache">
+        <p>Saisis l'adresse e-mail de ton compte TIZH. Tu recevras un lien pour choisir un nouveau mot de passe, puis tu pourras revenir ici pour supprimer ton compte.</p>
+        <label for="email-oubli">Adresse e-mail</label>
+        <input id="email-oubli" type="email" autocomplete="email" required>
+        <button type="submit" class="bouton" id="btn-oubli">Recevoir le lien</button>
+        <button type="button" class="bouton secondaire" id="btn-retour">Retour</button>
       </form>
 
       <div id="etape-confirmation" class="cache">
@@ -55,18 +64,6 @@
 
       <p id="message" class="message" role="status"></p>
     </div>
-
-    <h2>3. Par e-mail</h2>
-    <p>Si tu as oublié ton mot de passe ou que la suppression en ligne ne fonctionne pas, envoie-nous une demande :</p>
-    <p>
-      <a class="bouton email-bouton" href="#">Demander la suppression par e-mail</a>
-    </p>
-    <ul>
-      <li>Envoie ta demande <strong>depuis l'adresse e-mail de ton compte TIZH</strong>, pour que nous puissions vérifier qu'il s'agit bien de toi.</li>
-      <li>Indique ton <strong>pseudo</strong> TIZH.</li>
-      <li>Nous supprimons ton compte et te confirmons la suppression <strong>sous 30 jours maximum</strong>.</li>
-    </ul>
-    <p>Adresse : <a class="email" href="#" data-sujet="Demande de suppression de mon compte TIZH"></a></p>
 
     <h2>Données supprimées</h2>
     <p>Quand ton compte est supprimé, nous effaçons :</p>
@@ -106,7 +103,7 @@
   <script>
     // ---------- Suppression en ligne ----------
     var client = supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, {
-      auth: { persistSession: false, autoRefreshToken: false }
+      auth: { flowType: "implicit", persistSession: false, autoRefreshToken: false }
     });
 
     var formConnexion = document.getElementById("form-connexion");
@@ -165,7 +162,7 @@
         btnSupprimer.disabled = false;
         btnAnnuler.disabled = false;
         btnSupprimer.textContent = "Supprimer définitivement mon compte";
-        afficher("La suppression n'a pas fonctionné. Réessaie plus tard ou écris-nous par e-mail (voir ci-dessous).", "erreur");
+        afficher("La suppression n'a pas fonctionné. Réessaie plus tard ou écris-nous à " + CONTACT_EMAIL + ".", "erreur");
         return;
       }
 
@@ -174,11 +171,42 @@
       afficher("Ton compte TIZH et tes données ont été supprimés. Tu peux désinstaller l'application.", "succes");
     });
 
-    // ---------- Demande par e-mail ----------
-    document.querySelectorAll(".email-bouton").forEach(function (el) {
-      el.href = "mailto:" + CONTACT_EMAIL +
-        "?subject=" + encodeURIComponent("Demande de suppression de mon compte TIZH") +
-        "&body=" + encodeURIComponent("Bonjour,\n\nJe souhaite supprimer mon compte TIZH et les données associées.\n\nMon pseudo : \n\nMerci.");
+    // ---------- Mot de passe oublié ----------
+    var formOubli = document.getElementById("form-oubli");
+    var btnOubli = document.getElementById("btn-oubli");
+
+    document.getElementById("lien-oubli").addEventListener("click", function (e) {
+      e.preventDefault();
+      afficher("");
+      document.getElementById("email-oubli").value = document.getElementById("email").value;
+      formConnexion.classList.add("cache");
+      formOubli.classList.remove("cache");
+    });
+
+    document.getElementById("btn-retour").addEventListener("click", function () {
+      afficher("");
+      formOubli.classList.add("cache");
+      formConnexion.classList.remove("cache");
+    });
+
+    formOubli.addEventListener("submit", async function (e) {
+      e.preventDefault();
+      btnOubli.disabled = true;
+      btnOubli.textContent = "Envoi…";
+
+      var res = await client.auth.resetPasswordForEmail(
+        document.getElementById("email-oubli").value.trim(),
+        { redirectTo: new URL("nouveau-mot-de-passe.html", window.location.href).href }
+      );
+
+      btnOubli.disabled = false;
+      btnOubli.textContent = "Recevoir le lien";
+
+      if (res.error) {
+        afficher("L'envoi n'a pas fonctionné. Réessaie dans quelques minutes.", "erreur");
+        return;
+      }
+      afficher("Si un compte TIZH existe avec cette adresse, tu vas recevoir un e-mail avec un lien pour choisir un nouveau mot de passe. Pense à vérifier tes spams.", "succes");
     });
   </script>
 </body>
