@@ -23,7 +23,7 @@
     <h1>Supprimer ton compte TIZH</h1>
     <p class="version">Application TIZH, éditée par Malo Hamieau et Antoine Baudoin.</p>
 
-    <p>Tu peux supprimer ton compte TIZH et les données qui y sont liées à tout moment, gratuitement. Deux possibilités :</p>
+    <p>Tu peux supprimer ton compte TIZH et les données qui y sont liées à tout moment, gratuitement. Trois possibilités :</p>
 
     <h2>1. Depuis l'application</h2>
     <ol>
@@ -34,8 +34,30 @@
     </ol>
     <p>La suppression est immédiate et définitive.</p>
 
-    <h2>2. Sans l'application, par e-mail</h2>
-    <p>Si tu n'as plus l'application ou que tu ne peux plus te connecter, envoie-nous une demande de suppression :</p>
+    <h2>2. Sur ce site, sans l'application</h2>
+    <p>Connecte-toi avec l'adresse e-mail et le mot de passe de ton compte TIZH. Ton compte sera supprimé immédiatement.</p>
+
+    <div class="formulaire">
+      <form id="form-connexion">
+        <label for="email">Adresse e-mail</label>
+        <input id="email" type="email" autocomplete="email" required>
+        <label for="mdp">Mot de passe</label>
+        <input id="mdp" type="password" autocomplete="current-password" required>
+        <button type="submit" class="bouton" id="btn-connexion">Continuer</button>
+      </form>
+
+      <div id="etape-confirmation" class="cache">
+        <p>Tu es connecté en tant que <strong id="email-connecte"></strong>.</p>
+        <p><strong>La suppression est définitive</strong> : ton profil, tes activités, tes clubs, tes messages et tes photos seront effacés et ne pourront pas être récupérés.</p>
+        <button type="button" class="bouton danger" id="btn-supprimer">Supprimer définitivement mon compte</button>
+        <button type="button" class="bouton secondaire" id="btn-annuler">Annuler</button>
+      </div>
+
+      <p id="message" class="message" role="status"></p>
+    </div>
+
+    <h2>3. Par e-mail</h2>
+    <p>Si tu as oublié ton mot de passe ou que la suppression en ligne ne fonctionne pas, envoie-nous une demande :</p>
     <p>
       <a class="bouton email-bouton" href="#">Demander la suppression par e-mail</a>
     </p>
@@ -80,7 +102,79 @@
   </footer>
 
   <script src="site.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script>
+    // ---------- Suppression en ligne ----------
+    var client = supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, {
+      auth: { persistSession: false, autoRefreshToken: false }
+    });
+
+    var formConnexion = document.getElementById("form-connexion");
+    var etapeConfirmation = document.getElementById("etape-confirmation");
+    var btnConnexion = document.getElementById("btn-connexion");
+    var btnSupprimer = document.getElementById("btn-supprimer");
+    var btnAnnuler = document.getElementById("btn-annuler");
+    var message = document.getElementById("message");
+
+    function afficher(texte, type) {
+      message.textContent = texte;
+      message.className = "message" + (type ? " " + type : "");
+    }
+
+    formConnexion.addEventListener("submit", async function (e) {
+      e.preventDefault();
+      afficher("");
+      btnConnexion.disabled = true;
+      btnConnexion.textContent = "Connexion…";
+
+      var res = await client.auth.signInWithPassword({
+        email: document.getElementById("email").value.trim(),
+        password: document.getElementById("mdp").value
+      });
+
+      btnConnexion.disabled = false;
+      btnConnexion.textContent = "Continuer";
+
+      if (res.error) {
+        afficher("E-mail ou mot de passe incorrect.", "erreur");
+        return;
+      }
+
+      document.getElementById("email-connecte").textContent = res.data.user.email;
+      formConnexion.classList.add("cache");
+      etapeConfirmation.classList.remove("cache");
+    });
+
+    btnAnnuler.addEventListener("click", async function () {
+      await client.auth.signOut();
+      document.getElementById("mdp").value = "";
+      etapeConfirmation.classList.add("cache");
+      formConnexion.classList.remove("cache");
+      afficher("Suppression annulée. Ton compte n'a pas été modifié.");
+    });
+
+    btnSupprimer.addEventListener("click", async function () {
+      btnSupprimer.disabled = true;
+      btnAnnuler.disabled = true;
+      btnSupprimer.textContent = "Suppression en cours…";
+      afficher("");
+
+      var res = await client.functions.invoke("delete-account");
+
+      if (res.error) {
+        btnSupprimer.disabled = false;
+        btnAnnuler.disabled = false;
+        btnSupprimer.textContent = "Supprimer définitivement mon compte";
+        afficher("La suppression n'a pas fonctionné. Réessaie plus tard ou écris-nous par e-mail (voir ci-dessous).", "erreur");
+        return;
+      }
+
+      await client.auth.signOut();
+      etapeConfirmation.classList.add("cache");
+      afficher("Ton compte TIZH et tes données ont été supprimés. Tu peux désinstaller l'application.", "succes");
+    });
+
+    // ---------- Demande par e-mail ----------
     document.querySelectorAll(".email-bouton").forEach(function (el) {
       el.href = "mailto:" + CONTACT_EMAIL +
         "?subject=" + encodeURIComponent("Demande de suppression de mon compte TIZH") +
