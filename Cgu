@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TIZH — Conditions générales d'utilisation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="barre">
+      <a class="logo" href="index.html">TIZH</a>
+      <nav>
+        <a href="cgu.html" class="actif">CGU</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="suppression-compte.html">Supprimer mon compte</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Conditions générales d'utilisation</h1>
+    <p class="version">Version du <span class="version-date"></span></p>
+
+    <h2>Article 1 — Objet, éditeur et acceptation</h2>
+    <p>TIZH est une application gratuite qui permet de trouver, créer et rejoindre des activités sportives, des tournois, des événements et des clubs près de chez toi. Les présentes conditions générales d'utilisation (« CGU ») fixent les règles d'utilisation de l'application.</p>
+    <p><strong>Éditeur.</strong> TIZH est édité par Malo Hamieau et Antoine Baudoin (<span class="a-completer">[statut juridique]</span>, <span class="a-completer">[adresse postale]</span>). Contact : <a class="email" href="#"></a>.</p>
+    <p><strong>Hébergeur.</strong> Les données de l'application sont hébergées par Supabase Pte. Ltd., 65 Chulia Street #38-02/03, OCBC Centre, Singapour 049513, sur des serveurs Amazon Web Services situés en Irlande (région eu-west-1).</p>
+    <p><strong>Acceptation.</strong> En créant un compte, tu coches la case d'acceptation et tu acceptes ces CGU ainsi que la <a href="confidentialite.html">politique de confidentialité</a>. Si tu n'es pas d'accord, n'utilise pas TIZH.</p>
+    <p><strong>Version de test.</strong> TIZH est en cours de développement. Des fonctions peuvent changer, être interrompues ou disparaître, et des données de test peuvent être effacées.</p>
+
+    <h2>Article 2 — Ton compte</h2>
+    <p><strong>Âge minimum.</strong> Il faut avoir au moins 15 ans pour créer un compte. Si nous apprenons qu'un compte appartient à une personne de moins de 15 ans, nous le supprimons. Entre 15 et 17 ans, nous te conseillons de prévenir un parent avant de rejoindre une activité avec des personnes que tu ne connais pas.</p>
+    <p><strong>Informations exactes.</strong> Tu crées un seul compte, à ton nom, avec des informations exactes : adresse e-mail, pseudo, prénom, nom, ville et sports favoris. Tu ne te fais pas passer pour quelqu'un d'autre.</p>
+    <p><strong>Sécurité.</strong> Ton mot de passe est personnel. Tu es responsable de ce qui est fait avec ton compte. Si tu penses que quelqu'un l'utilise à ta place, change ton mot de passe et écris-nous à <a class="email" href="#"></a>.</p>
+    <p><strong>Suppression.</strong> Tu peux supprimer ton compte à tout moment dans Paramètres › Supprimer mon compte (voir aussi la page <a href="suppression-compte.html">Supprimer mon compte</a>). La suppression est définitive : ton profil, tes activités, tes clubs (sauf si tu en as transmis la gestion), tes équipes et tes messages sont effacés.</p>
+
+    <h2>Article 3 — Activités, tournois, événements et clubs</h2>
+    <p>TIZH met en relation des sportifs. TIZH n'organise pas les activités, ne vérifie pas les lieux et n'est pas présent sur place : chaque activité est organisée par un utilisateur.</p>
+    <p>Si tu organises une activité, un tournoi ou un événement, tu t'engages à :</p>
+    <ul>
+      <li>donner des informations exactes : sport, date, heure, lieu, niveau, nombre de places, prix et matériel ;</li>
+      <li>choisir un lieu ouvert à la pratique, où tu as le droit d'organiser l'activité ;</li>
+      <li>prévenir les participants rapidement en cas de changement ou d'annulation ;</li>
+      <li>respecter les règles du tournoi que tu as annoncées et saisir des résultats honnêtes.</li>
+    </ul>
+    <p>Si tu participes, tu viens aux activités que tu as rejointes ou tu te désinscris à temps. Quand tu inscris une équipe à un tournoi, tu confirmes que ses membres sont d'accord pour y figurer.</p>
+    <p><strong>Événements.</strong> Un événement regroupe plusieurs tournois au même endroit. Chaque tournoi garde ses inscriptions, son forum et son classement. Si l'organisateur retire un tournoi, les joueurs des équipes inscrites sont prévenus par message.</p>
+    <p><strong>Clubs et groupes.</strong> Le fondateur d'un club gère ses membres, ses groupes et sa discussion. Il peut accepter, refuser ou retirer des membres, et transmettre la gestion du club à un autre membre.</p>
+    <p><strong>Fair-play et médailles.</strong> Après une activité, les participants peuvent se donner des bonus ou des malus de fair-play (triche, comportement, retard, absence). Ces votes forment un niveau de fair-play visible sur le profil. Les votes doivent être sincères : un vote abusif peut être retiré. Les médailles et statistiques sont calculées par l'app à partir de tes activités.</p>
+    <p><strong>Handisport.</strong> Les activités handisport sont ouvertes à tous. TIZH ne te demande jamais si tu es en situation de handicap.</p>
+
+    <h2>Article 4 — Messages, contenus et modération</h2>
+    <p>Tu restes propriétaire de ce que tu publies : messages, photos, titres et descriptions d'activités, noms et descriptions de clubs. Tu autorises TIZH, gratuitement et pour la durée de leur publication, à les héberger et à les afficher dans l'application aux personnes concernées.</p>
+    <p>Ce qui est interdit dans les messages, forums, profils, activités et clubs :</p>
+    <ul>
+      <li>insultes, menaces, harcèlement, propos haineux ou discriminatoires ;</li>
+      <li>contenus sexuels, violents ou illégaux ;</li>
+      <li>spam, publicité non sollicitée, arnaques ;</li>
+      <li>se faire passer pour quelqu'un d'autre ;</li>
+      <li>publier les coordonnées ou la photo d'une autre personne sans son accord ;</li>
+      <li>utiliser TIZH pour autre chose que la pratique sportive entre utilisateurs.</li>
+    </ul>
+    <p><strong>Modération.</strong> Un filtre masque automatiquement les insultes les plus courantes, en français, anglais, espagnol et allemand. Tu peux signaler un utilisateur, un message ou un club, et bloquer un utilisateur : il ne peut alors plus t'écrire. L'équipe TIZH examine les signalements et peut retirer un contenu, suspendre ou supprimer un compte.</p>
+    <p><strong>Messages privés.</strong> L'équipe TIZH ne lit pas tes messages. Quand tu signales un message, son texte est transmis à l'équipe avec ton signalement.</p>
+    <p><strong>Qui peut t'écrire.</strong> Dans Paramètres, tu choisis si tout le monde ou seulement tes amis peuvent t'envoyer des messages, et qui voit tes activités.</p>
+
+    <h2>Article 5 — Paiements, pratique sportive et responsabilités</h2>
+    <p><strong>Paiements.</strong> TIZH est gratuit et n'encaisse aucun argent. Le prix d'une activité ou d'un tournoi est fixé par son organisateur et réglé directement entre les participants et lui, en dehors de l'application. TIZH n'intervient pas dans ces paiements, ni dans les remboursements ou les litiges qui en découlent.</p>
+    <p><strong>Pratique sportive.</strong> Tu pratiques sous ta propre responsabilité. Avant de rejoindre une activité, vérifie que ton état de santé et ton niveau te le permettent, et demande l'avis d'un médecin en cas de doute. Nous te conseillons d'avoir une assurance responsabilité civile, et une assurance individuelle accident pour les sports à risque.</p>
+    <p><strong>Rencontres.</strong> Les activités réunissent des personnes qui ne se connaissent pas toujours. Privilégie les lieux publics, dis à un proche où tu vas, et signale tout comportement déplacé.</p>
+    <p><strong>Responsabilité de TIZH.</strong> Nous faisons notre possible pour que l'application fonctionne correctement, sans pouvoir garantir qu'elle soit toujours disponible ou sans erreur. TIZH n'est pas responsable du déroulement des activités, des dommages survenus pendant leur pratique, ni des contenus publiés par les utilisateurs, sauf s'il n'a pas retiré rapidement un contenu manifestement illégal qui lui a été signalé. Ces limites s'appliquent dans la mesure permise par la loi.</p>
+
+    <h2>Article 6 — Propriété intellectuelle, suspension, modifications et litiges</h2>
+    <p><strong>Propriété intellectuelle.</strong> Le nom TIZH, son logo, ses illustrations de sports, ses médailles et le code de l'application appartiennent à leurs éditeurs. Tu ne peux pas les copier ou les réutiliser sans autorisation.</p>
+    <p><strong>Suspension.</strong> En cas de manquement à ces CGU, nous pouvons retirer un contenu, suspendre ou supprimer ton compte. Sauf urgence (danger pour d'autres utilisateurs, contenu illégal), nous te prévenons d'abord par message et tu peux nous répondre à <a class="email" href="#"></a>.</p>
+    <p><strong>Modifications.</strong> Nous pouvons modifier ces CGU, par exemple quand une nouvelle fonction arrive. Nous te prévenons dans l'application au moins 15 jours avant l'entrée en vigueur d'une modification importante. Si tu continues d'utiliser TIZH ensuite, tu acceptes la nouvelle version ; sinon, tu peux supprimer ton compte.</p>
+    <p><strong>Droit applicable et litiges.</strong> Ces CGU sont soumises au droit français. En cas de désaccord, écris-nous d'abord à <a class="email" href="#"></a> pour chercher une solution amiable. À défaut, le litige relève des tribunaux français compétents ; si tu es consommateur, tu peux aussi saisir le tribunal de ton domicile.</p>
+  </main>
+
+  <footer>
+    © <span class="annee"></span> TIZH — <a href="confidentialite.html">Confidentialité</a> · <a href="suppression-compte.html">Supprimer mon compte</a>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>
