@@ -2,7 +2,7 @@
 //  À MODIFIER ICI UNIQUEMENT : ces deux valeurs sont reprises
 //  automatiquement sur toutes les pages du site.
 // ============================================================
-const CONTACT_EMAIL = "[e-mail de contact]";   // ex. : contact@tizh.app
+const CONTACT_EMAIL = "contact@tizh.app";
 const VERSION_DATE  = "[date]";                 // ex. : 15 janvier 2027
 
 // Connexion à Supabase (page de suppression de compte)
