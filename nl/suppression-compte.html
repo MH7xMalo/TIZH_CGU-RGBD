@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TIZH — Mijn account verwijderen</title>
+  <meta name="description" content="TIZH, de app om sportactiviteiten bij u in de buurt te vinden, te maken en eraan deel te nemen.">
+  <link rel="canonical" href="https://tizh.app/nl/suppression-compte.html">
+  <link rel="alternate" hreflang="fr" href="https://tizh.app/suppression-compte.html">
+  <link rel="alternate" hreflang="en" href="https://tizh.app/en/suppression-compte.html">
+  <link rel="alternate" hreflang="es" href="https://tizh.app/es/suppression-compte.html">
+  <link rel="alternate" hreflang="de" href="https://tizh.app/de/suppression-compte.html">
+  <link rel="alternate" hreflang="nl" href="https://tizh.app/nl/suppression-compte.html">
+  <link rel="alternate" hreflang="x-default" href="https://tizh.app/suppression-compte.html">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta name="theme-color" content="#770C38">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header>
+    <div class="barre">
+      <a class="logo" href="index.html"><img src="../logo-rond.png" alt=""> TIZH</a>
+      <div class="outils">
+      <details class="langue">
+        <summary aria-label="Taal : Nederlands">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.7 5.7 3.7 9s-1.2 6.3-3.7 9c-2.5-2.7-3.7-5.7-3.7-9S9.5 5.7 12 3z"/></svg>
+          NL
+          <svg class="fleche" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <div class="menu-langues">
+          <a href="../suppression-compte.html" hreflang="fr" lang="fr">Français <span>FR</span></a>
+          <a href="../en/suppression-compte.html" hreflang="en" lang="en">English <span>EN</span></a>
+          <a href="../es/suppression-compte.html" hreflang="es" lang="es">Español <span>ES</span></a>
+          <a href="../de/suppression-compte.html" hreflang="de" lang="de">Deutsch <span>DE</span></a>
+          <a href="suppression-compte.html" hreflang="nl" lang="nl" aria-current="true">Nederlands <span>NL</span></a>
+        </div>
+      </details>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-contenu">
+      <div>
+        <span class="etiquette">Je account</span>
+        <h1>Je TIZH-account verwijderen</h1>
+        <p>Cantar vindt het jammer dat je weggaat, maar jij beslist. Je kunt je account en je gegevens op elk moment gratis verwijderen.</p>
+      </div>
+      <img class="hero-avatar" src="../cantar-avatar.png" alt="Cantar, de mascotte van TIZH">
+    </div>
+  </section>
+
+  <main class="remonte">
+    <section class="article">
+      <h2><span class="num">01</span> Via de app</h2>
+      <ol class="etapes">
+        <li>Open de TIZH-app en log in.</li>
+        <li>Ga naar <strong>Instellingen</strong>.</li>
+        <li>Tik op <strong>Mijn account verwijderen</strong>.</li>
+        <li>Bevestig het verwijderen.</li>
+      </ol>
+      <p>Het verwijderen gebeurt direct en is definitief.</p>
+    </section>
+
+    <section class="article">
+      <h2><span class="num">02</span> Op deze website, zonder de app</h2>
+      <p>Log in met het e-mailadres en het wachtwoord van je TIZH-account. Je account wordt direct verwijderd.</p>
+      <div class="formulaire">
+        <form id="form-connexion">
+          <label for="email">E-mailadres</label>
+          <input id="email" type="email" autocomplete="email" required>
+          <label for="mdp">Wachtwoord</label>
+          <input id="mdp" type="password" autocomplete="current-password" required>
+          <button type="submit" class="bouton" id="btn-connexion">Doorgaan</button>
+          <p class="lien-oubli"><a href="#" id="lien-oubli">Wachtwoord vergeten?</a></p>
+        </form>
+
+        <form id="form-oubli" class="cache">
+          <p>Vul het e-mailadres van je TIZH-account in. Je ontvangt een link om een nieuw wachtwoord te kiezen. Daarna kun je hier terugkomen om je account te verwijderen.</p>
+          <label for="email-oubli">E-mailadres</label>
+          <input id="email-oubli" type="email" autocomplete="email" required>
+          <button type="submit" class="bouton" id="btn-oubli">Link ontvangen</button>
+          <button type="button" class="bouton secondaire" id="btn-retour">Terug</button>
+        </form>
+
+        <div id="etape-confirmation" class="cache">
+          <p>Je bent ingelogd als <strong id="email-connecte"></strong>.</p>
+          <p><strong>Verwijderen is definitief</strong>: je profiel, je activiteiten, je clubs, je berichten en je foto's worden gewist en kunnen niet worden hersteld.</p>
+          <button type="button" class="bouton danger" id="btn-supprimer">Mijn account definitief verwijderen</button>
+          <button type="button" class="bouton secondaire" id="btn-annuler">Annuleren</button>
+        </div>
+
+        <p id="message" class="message" role="status"></p>
+      </div>
+    </section>
+
+    <section class="article">
+      <h2 class="simple">Verwijderde gegevens</h2>
+      <p>Als je account wordt verwijderd, wissen we:</p>
+      <ul>
+        <li>je account en je profiel: e-mailadres, wachtwoord, gebruikersnaam, voornaam, achternaam, woonplaats, favoriete sporten, taal, instellingen;</li>
+        <li>je activiteiten, toernooien en evenementen, je teams, resultaten, medailles en statistieken;</li>
+        <li>je clubs, tenzij je het beheer vóór het verwijderen aan een ander lid hebt overgedragen;</li>
+        <li>je vrienden, vriendschapsverzoeken, fair-playstemmen en geblokkeerde gebruikers;</li>
+        <li>je berichten: die verdwijnen ook uit de gesprekken van de mensen met wie je hebt gepraat.</li>
+      </ul>
+    </section>
+
+    <section class="article">
+      <h2 class="simple">Tijdelijk bewaarde gegevens</h2>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Gegevens</th><th>Bewaartermijn na het verwijderen</th></tr>
+          <tr><td>Foto's (profiel, clubs, activiteiten, geschiedenis)</td><td>Binnen 30 dagen gewist</td></tr>
+          <tr><td>Meldingen die je hebt gedaan of die over jou gaan</td><td>1 jaar na afhandeling, voor de veiligheid van de gebruikers</td></tr>
+          <tr><td>Technische logbestanden van de hostingprovider (IP-adres)</td><td>Enkele dagen, volgens de termijn van onze hostingprovider Supabase</td></tr>
+        </table>
+      </div>
+      <p>De gegevens op je telefoon (inlogsessie, taal, instellingen) worden gewist wanneer je de app verwijdert.</p>
+    </section>
+
+    <section class="article">
+      <h2 class="simple">Alleen bepaalde gegevens verwijderen</h2>
+      <p>Je hoeft niet je hele account te verwijderen. In de app kun je je profiel aanpassen, je foto's verwijderen, een club verlaten of je afmelden voor een activiteit. Voor andere verzoeken kun je ons mailen op <a class="email" href="#"></a>.</p>
+      <div class="encadre">
+        <img src="../cantar-avatar.png" alt="">
+        <span>Meer weten over je gegevens en je rechten? Lees ons <a href="confidentialite.html">privacybeleid</a>.</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <img src="../logo-rond.png" alt="">
+    © <span class="annee"></span> TIZH — Malo Hamieau en Antoine Baudoin
+  </footer>
+
+  <script src="../site.js"></script>
+  <script>window.T = {"connexion": "Inloggen…", "identifiants": "Onjuist e-mailadres of wachtwoord.", "annule": "Verwijderen geannuleerd. Je account is niet gewijzigd.", "enCours": "Bezig met verwijderen…", "echec": "Het verwijderen is niet gelukt. Probeer het later opnieuw of mail ons op {email}.", "supprime": "Je TIZH-account en je gegevens zijn verwijderd. Je kunt de app nu verwijderen van je telefoon.", "envoi": "Versturen…", "envoiEchec": "Het versturen is niet gelukt. Probeer het over een paar minuten opnieuw.", "envoiOk": "Als er een TIZH-account met dit adres bestaat, ontvang je een e-mail met een link om een nieuw wachtwoord te kiezen. Kijk ook in je spammap."};</script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../suppression.js"></script>
+</body>
+</html>

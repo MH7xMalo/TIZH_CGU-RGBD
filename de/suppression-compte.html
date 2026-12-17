@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TIZH — Konto löschen</title>
+  <meta name="description" content="TIZH, die App, um Sportaktivitäten in Ihrer Nähe zu finden, zu erstellen und daran teilzunehmen.">
+  <link rel="canonical" href="https://tizh.app/de/suppression-compte.html">
+  <link rel="alternate" hreflang="fr" href="https://tizh.app/suppression-compte.html">
+  <link rel="alternate" hreflang="en" href="https://tizh.app/en/suppression-compte.html">
+  <link rel="alternate" hreflang="es" href="https://tizh.app/es/suppression-compte.html">
+  <link rel="alternate" hreflang="de" href="https://tizh.app/de/suppression-compte.html">
+  <link rel="alternate" hreflang="nl" href="https://tizh.app/nl/suppression-compte.html">
+  <link rel="alternate" hreflang="x-default" href="https://tizh.app/suppression-compte.html">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta name="theme-color" content="#770C38">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header>
+    <div class="barre">
+      <a class="logo" href="index.html"><img src="../logo-rond.png" alt=""> TIZH</a>
+      <div class="outils">
+      <details class="langue">
+        <summary aria-label="Sprache : Deutsch">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.7 5.7 3.7 9s-1.2 6.3-3.7 9c-2.5-2.7-3.7-5.7-3.7-9S9.5 5.7 12 3z"/></svg>
+          DE
+          <svg class="fleche" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <div class="menu-langues">
+          <a href="../suppression-compte.html" hreflang="fr" lang="fr">Français <span>FR</span></a>
+          <a href="../en/suppression-compte.html" hreflang="en" lang="en">English <span>EN</span></a>
+          <a href="../es/suppression-compte.html" hreflang="es" lang="es">Español <span>ES</span></a>
+          <a href="suppression-compte.html" hreflang="de" lang="de" aria-current="true">Deutsch <span>DE</span></a>
+          <a href="../nl/suppression-compte.html" hreflang="nl" lang="nl">Nederlands <span>NL</span></a>
+        </div>
+      </details>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-contenu">
+      <div>
+        <span class="etiquette">Dein Konto</span>
+        <h1>Dein TIZH-Konto löschen</h1>
+        <p>Cantar ist traurig, dich gehen zu sehen, aber du entscheidest. Du kannst dein Konto und deine Daten jederzeit kostenlos löschen.</p>
+      </div>
+      <img class="hero-avatar" src="../cantar-avatar.png" alt="Cantar, das Maskottchen von TIZH">
+    </div>
+  </section>
+
+  <main class="remonte">
+    <section class="article">
+      <h2><span class="num">01</span> In der App</h2>
+      <ol class="etapes">
+        <li>Öffne die TIZH-App und melde dich an.</li>
+        <li>Gehe zu <strong>Einstellungen</strong>.</li>
+        <li>Tippe auf <strong>Konto löschen</strong>.</li>
+        <li>Bestätige die Löschung.</li>
+      </ol>
+      <p>Die Löschung erfolgt sofort und endgültig.</p>
+    </section>
+
+    <section class="article">
+      <h2><span class="num">02</span> Auf dieser Website, ohne die App</h2>
+      <p>Melde dich mit der E-Mail-Adresse und dem Passwort deines TIZH-Kontos an. Dein Konto wird sofort gelöscht.</p>
+      <div class="formulaire">
+        <form id="form-connexion">
+          <label for="email">E-Mail-Adresse</label>
+          <input id="email" type="email" autocomplete="email" required>
+          <label for="mdp">Passwort</label>
+          <input id="mdp" type="password" autocomplete="current-password" required>
+          <button type="submit" class="bouton" id="btn-connexion">Weiter</button>
+          <p class="lien-oubli"><a href="#" id="lien-oubli">Passwort vergessen?</a></p>
+        </form>
+
+        <form id="form-oubli" class="cache">
+          <p>Gib die E-Mail-Adresse deines TIZH-Kontos ein. Du erhältst einen Link, um ein neues Passwort zu wählen. Danach kannst du hierher zurückkommen und dein Konto löschen.</p>
+          <label for="email-oubli">E-Mail-Adresse</label>
+          <input id="email-oubli" type="email" autocomplete="email" required>
+          <button type="submit" class="bouton" id="btn-oubli">Link anfordern</button>
+          <button type="button" class="bouton secondaire" id="btn-retour">Zurück</button>
+        </form>
+
+        <div id="etape-confirmation" class="cache">
+          <p>Du bist angemeldet als <strong id="email-connecte"></strong>.</p>
+          <p><strong>Die Löschung ist endgültig</strong>: Dein Profil, deine Aktivitäten, deine Vereine, deine Nachrichten und deine Fotos werden gelöscht und können nicht wiederhergestellt werden.</p>
+          <button type="button" class="bouton danger" id="btn-supprimer">Mein Konto endgültig löschen</button>
+          <button type="button" class="bouton secondaire" id="btn-annuler">Abbrechen</button>
+        </div>
+
+        <p id="message" class="message" role="status"></p>
+      </div>
+    </section>
+
+    <section class="article">
+      <h2 class="simple">Gelöschte Daten</h2>
+      <p>Wenn dein Konto gelöscht wird, löschen wir:</p>
+      <ul>
+        <li>dein Konto und dein Profil: E-Mail-Adresse, Passwort, Benutzername, Vorname, Nachname, Stadt, Lieblingssportarten, Sprache, Einstellungen;</li>
+        <li>deine Aktivitäten, Turniere und Events, deine Teams, Ergebnisse, Medaillen und Statistiken;</li>
+        <li>deine Vereine, es sei denn, du hast ihre Verwaltung vor der Löschung an ein anderes Mitglied übertragen;</li>
+        <li>deine Freunde, Freundschaftsanfragen, Fair-Play-Bewertungen und blockierten Nutzer;</li>
+        <li>deine Nachrichten: Sie verschwinden auch aus den Unterhaltungen deiner Gesprächspartner.</li>
+      </ul>
+    </section>
+
+    <section class="article">
+      <h2 class="simple">Vorübergehend gespeicherte Daten</h2>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Daten</th><th>Speicherdauer nach der Löschung</th></tr>
+          <tr><td>Fotos (Profil, Vereine, Aktivitäten, Verlauf)</td><td>Innerhalb von 30 Tagen gelöscht</td></tr>
+          <tr><td>Meldungen, die du gemacht hast oder die dich betreffen</td><td>1 Jahr nach ihrer Bearbeitung, zur Sicherheit der Nutzer</td></tr>
+          <tr><td>Technische Protokolle des Hosters (IP-Adresse)</td><td>Einige Tage, je nach der von unserem Hoster Supabase festgelegten Dauer</td></tr>
+        </table>
+      </div>
+      <p>Die auf deinem Telefon gespeicherten Daten (Anmeldesitzung, Sprache, Einstellungen) werden gelöscht, wenn du die App deinstallierst.</p>
+    </section>
+
+    <section class="article">
+      <h2 class="simple">Nur bestimmte Daten löschen</h2>
+      <p>Du musst nicht dein ganzes Konto löschen. In der App kannst du dein Profil bearbeiten, deine Fotos löschen, einen Verein verlassen oder dich von einer Aktivität abmelden. Für alle anderen Anfragen schreib uns an <a class="email" href="#"></a>.</p>
+      <div class="encadre">
+        <img src="../cantar-avatar.png" alt="">
+        <span>Mehr über deine Daten und deine Rechte erfährst du in unserer <a href="confidentialite.html">Datenschutzerklärung</a>.</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <img src="../logo-rond.png" alt="">
+    © <span class="annee"></span> TIZH — Malo Hamieau und Antoine Baudoin
+  </footer>
+
+  <script src="../site.js"></script>
+  <script>window.T = {"connexion": "Anmeldung…", "identifiants": "E-Mail-Adresse oder Passwort ist falsch.", "annule": "Löschung abgebrochen. Dein Konto wurde nicht verändert.", "enCours": "Wird gelöscht…", "echec": "Die Löschung hat nicht funktioniert. Versuche es später erneut oder schreib uns an {email}.", "supprime": "Dein TIZH-Konto und deine Daten wurden gelöscht. Du kannst die App jetzt deinstallieren.", "envoi": "Wird gesendet…", "envoiEchec": "Das Senden hat nicht funktioniert. Versuche es in ein paar Minuten erneut.", "envoiOk": "Falls ein TIZH-Konto mit dieser Adresse existiert, erhältst du eine E-Mail mit einem Link, um ein neues Passwort zu wählen. Schau auch in deinem Spam-Ordner nach."};</script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../suppression.js"></script>
+</body>
+</html>
