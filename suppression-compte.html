@@ -14,87 +14,103 @@
 <body>
   <header>
     <div class="barre">
-      <a class="logo" href="index.html">TIZH</a>
+      <a class="logo" href="index.html"><img src="logo-rond.png" alt=""> TIZH</a>
     </div>
   </header>
 
-  <main>
-    <h1>Supprimer ton compte TIZH</h1>
-    <p class="version">Application TIZH, éditée par Malo Hamieau et Antoine Baudoin.</p>
-
-    <p>Tu peux supprimer ton compte TIZH et les données qui y sont liées à tout moment, gratuitement. Deux possibilités :</p>
-
-    <h2>1. Depuis l'application</h2>
-    <ol>
-      <li>Ouvre l'application TIZH et connecte-toi.</li>
-      <li>Va dans <strong>Paramètres</strong>.</li>
-      <li>Appuie sur <strong>Supprimer mon compte</strong>.</li>
-      <li>Confirme la suppression.</li>
-    </ol>
-    <p>La suppression est immédiate et définitive.</p>
-
-    <h2>2. Sur ce site, sans l'application</h2>
-    <p>Connecte-toi avec l'adresse e-mail et le mot de passe de ton compte TIZH. Ton compte sera supprimé immédiatement.</p>
-
-    <div class="formulaire">
-      <form id="form-connexion">
-        <label for="email">Adresse e-mail</label>
-        <input id="email" type="email" autocomplete="email" required>
-        <label for="mdp">Mot de passe</label>
-        <input id="mdp" type="password" autocomplete="current-password" required>
-        <button type="submit" class="bouton" id="btn-connexion">Continuer</button>
-        <p class="lien-oubli"><a href="#" id="lien-oubli">Mot de passe oublié ?</a></p>
-      </form>
-
-      <form id="form-oubli" class="cache">
-        <p>Saisis l'adresse e-mail de ton compte TIZH. Tu recevras un lien pour choisir un nouveau mot de passe, puis tu pourras revenir ici pour supprimer ton compte.</p>
-        <label for="email-oubli">Adresse e-mail</label>
-        <input id="email-oubli" type="email" autocomplete="email" required>
-        <button type="submit" class="bouton" id="btn-oubli">Recevoir le lien</button>
-        <button type="button" class="bouton secondaire" id="btn-retour">Retour</button>
-      </form>
-
-      <div id="etape-confirmation" class="cache">
-        <p>Tu es connecté en tant que <strong id="email-connecte"></strong>.</p>
-        <p><strong>La suppression est définitive</strong> : ton profil, tes activités, tes clubs, tes messages et tes photos seront effacés et ne pourront pas être récupérés.</p>
-        <button type="button" class="bouton danger" id="btn-supprimer">Supprimer définitivement mon compte</button>
-        <button type="button" class="bouton secondaire" id="btn-annuler">Annuler</button>
+  <section class="hero">
+    <div class="hero-contenu">
+      <div>
+        <span class="etiquette">Ton compte</span>
+        <h1>Supprimer ton compte TIZH</h1>
+        <p>Cantar sera triste de te voir partir, mais c'est toi qui décides. Tu peux supprimer ton compte et tes données à tout moment, gratuitement.</p>
       </div>
-
-      <p id="message" class="message" role="status"></p>
+      <img class="hero-avatar" src="cantar-avatar.png" alt="Cantar, la mascotte de TIZH">
     </div>
+  </section>
 
-    <h2>Données supprimées</h2>
-    <p>Quand ton compte est supprimé, nous effaçons :</p>
-    <ul>
-      <li>ton compte et ton profil : adresse e-mail, mot de passe, pseudo, prénom, nom, ville, sports favoris, langue, réglages ;</li>
-      <li>tes activités, tournois et événements, tes équipes, tes résultats, tes médailles et statistiques ;</li>
-      <li>tes clubs, sauf si tu en as transmis la gestion à un autre membre avant la suppression ;</li>
-      <li>tes amis, demandes d'ami, votes de fair-play et utilisateurs bloqués ;</li>
-      <li>tes messages : ils disparaissent aussi des conversations de tes interlocuteurs.</li>
-    </ul>
+  <main class="remonte">
+    <section class="article">
+      <h2><span class="num">01</span> Depuis l'application</h2>
+      <ol class="etapes">
+        <li>Ouvre l'application TIZH et connecte-toi.</li>
+        <li>Va dans <strong>Paramètres</strong>.</li>
+        <li>Appuie sur <strong>Supprimer mon compte</strong>.</li>
+        <li>Confirme la suppression.</li>
+      </ol>
+      <p>La suppression est immédiate et définitive.</p>
+    </section>
 
-    <h2>Données conservées temporairement</h2>
-    <div class="table-wrap">
-      <table>
-        <tr><th>Données</th><th>Durée de conservation après la suppression</th></tr>
-        <tr><td>Photos (profil, clubs, activités, historique)</td><td>Effacées dans les 30 jours</td></tr>
-        <tr><td>Signalements que tu as faits ou qui te concernent</td><td>1 an après leur traitement, pour la sécurité des utilisateurs</td></tr>
-        <tr><td>Journaux techniques de l'hébergeur (adresse IP)</td><td>Quelques jours, selon la durée fixée par notre hébergeur Supabase</td></tr>
-      </table>
-    </div>
-    <p>Les données enregistrées sur ton téléphone (session de connexion, langue, réglages) sont effacées quand tu désinstalles l'application.</p>
+    <section class="article">
+      <h2><span class="num">02</span> Sur ce site, sans l'application</h2>
+      <p>Connecte-toi avec l'adresse e-mail et le mot de passe de ton compte TIZH. Ton compte sera supprimé immédiatement.</p>
+    <div class="formulaire">
+        <form id="form-connexion">
+          <label for="email">Adresse e-mail</label>
+          <input id="email" type="email" autocomplete="email" required>
+          <label for="mdp">Mot de passe</label>
+          <input id="mdp" type="password" autocomplete="current-password" required>
+          <button type="submit" class="bouton" id="btn-connexion">Continuer</button>
+          <p class="lien-oubli"><a href="#" id="lien-oubli">Mot de passe oublié ?</a></p>
+        </form>
 
-    <h2>Supprimer seulement certaines données</h2>
-    <p>Tu n'es pas obligé de supprimer tout ton compte. Dans l'application, tu peux modifier ton profil, supprimer tes photos, quitter un club ou te désinscrire d'une activité. Pour toute autre demande, écris-nous à <a class="email" href="#"></a>.</p>
+        <form id="form-oubli" class="cache">
+          <p>Saisis l'adresse e-mail de ton compte TIZH. Tu recevras un lien pour choisir un nouveau mot de passe, puis tu pourras revenir ici pour supprimer ton compte.</p>
+          <label for="email-oubli">Adresse e-mail</label>
+          <input id="email-oubli" type="email" autocomplete="email" required>
+          <button type="submit" class="bouton" id="btn-oubli">Recevoir le lien</button>
+          <button type="button" class="bouton secondaire" id="btn-retour">Retour</button>
+        </form>
 
-    <div class="encadre">
-      Pour en savoir plus sur tes données et tes droits, consulte notre <a href="confidentialite.html">politique de confidentialité</a>.
-    </div>
+        <div id="etape-confirmation" class="cache">
+          <p>Tu es connecté en tant que <strong id="email-connecte"></strong>.</p>
+          <p><strong>La suppression est définitive</strong> : ton profil, tes activités, tes clubs, tes messages et tes photos seront effacés et ne pourront pas être récupérés.</p>
+          <button type="button" class="bouton danger" id="btn-supprimer">Supprimer définitivement mon compte</button>
+          <button type="button" class="bouton secondaire" id="btn-annuler">Annuler</button>
+        </div>
+
+        <p id="message" class="message" role="status"></p>
+      </div>
+    </section>
+
+    <section class="article">
+      <h2 class="simple">Données supprimées</h2>
+      <p>Quand ton compte est supprimé, nous effaçons :</p>
+      <ul>
+        <li>ton compte et ton profil : adresse e-mail, mot de passe, pseudo, prénom, nom, ville, sports favoris, langue, réglages ;</li>
+        <li>tes activités, tournois et événements, tes équipes, tes résultats, tes médailles et statistiques ;</li>
+        <li>tes clubs, sauf si tu en as transmis la gestion à un autre membre avant la suppression ;</li>
+        <li>tes amis, demandes d'ami, votes de fair-play et utilisateurs bloqués ;</li>
+        <li>tes messages : ils disparaissent aussi des conversations de tes interlocuteurs.</li>
+      </ul>
+    </section>
+
+    <section class="article">
+      <h2 class="simple">Données conservées temporairement</h2>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Données</th><th>Durée de conservation après la suppression</th></tr>
+          <tr><td>Photos (profil, clubs, activités, historique)</td><td>Effacées dans les 30 jours</td></tr>
+          <tr><td>Signalements que tu as faits ou qui te concernent</td><td>1 an après leur traitement, pour la sécurité des utilisateurs</td></tr>
+          <tr><td>Journaux techniques de l'hébergeur (adresse IP)</td><td>Quelques jours, selon la durée fixée par notre hébergeur Supabase</td></tr>
+        </table>
+      </div>
+      <p>Les données enregistrées sur ton téléphone (session de connexion, langue, réglages) sont effacées quand tu désinstalles l'application.</p>
+    </section>
+
+    <section class="article">
+      <h2 class="simple">Supprimer seulement certaines données</h2>
+      <p>Tu n'es pas obligé de supprimer tout ton compte. Dans l'application, tu peux modifier ton profil, supprimer tes photos, quitter un club ou te désinscrire d'une activité. Pour toute autre demande, écris-nous à <a class="email" href="#"></a>.</p>
+      <div class="encadre">
+        <img src="cantar-avatar.png" alt="">
+        <span>Pour en savoir plus sur tes données et tes droits, consulte notre <a href="confidentialite.html">politique de confidentialité</a>.</span>
+      </div>
+    </section>
   </main>
 
   <footer>
-    © <span class="annee"></span> TIZH
+    <img src="logo-rond.png" alt="">
+    © <span class="annee"></span> TIZH — Malo Hamieau et Antoine Baudoin
   </footer>
 
   <script src="site.js"></script>
