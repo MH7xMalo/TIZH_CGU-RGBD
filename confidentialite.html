@@ -13,7 +13,7 @@
 <body>
   <header>
     <div class="barre">
-      <a class="logo" href="index.html">TIZH</a>
+      <a class="logo" href="index.html"><img src="logo-rond.png" alt=""> TIZH</a>
       <nav>
         <a href="cgu.html">CGU</a>
         <a href="confidentialite.html" class="actif">Confidentialité</a>
@@ -21,12 +21,32 @@
     </div>
   </header>
 
-  <main>
-    <h1>Politique de confidentialité</h1>
-    <p class="version">Version du <span class="version-date"></span></p>
+  <section class="hero">
+    <div class="hero-contenu">
+      <div>
+        <span class="etiquette">Vos données</span>
+        <h1>Politique de confidentialité</h1>
+        <p>Ce que nous collectons, pourquoi, et comment vous gardez la main.<br><span style="opacity:.8">Version du <span class="version-date"></span></span></p>
+      </div>
+      <img class="hero-avatar" src="cantar-avatar.png" alt="Cantar, la mascotte de TIZH">
+    </div>
+  </section>
 
-    <h2>Article 1 — Responsables du traitement et données collectées</h2>
-    <p>Les responsables du traitement de vos données sont Malo Hamieau et Antoine Baudoin, éditeurs de TIZH. Contact : <a class="email" href="#"></a>. TIZH collecte uniquement les données nécessaires au fonctionnement de l'application, sans publicité ni revente.</p>
+  <main class="remonte">
+    <nav class="sommaire" aria-label="Sommaire">
+      <p>Sommaire</p>
+      <ol>
+        <li><a href="#article-1">1. Responsables du traitement et données collectées</a></li>
+        <li><a href="#article-2">2. Finalités et bases légales</a></li>
+        <li><a href="#article-3">3. Destinataires et hébergement des données</a></li>
+        <li><a href="#article-4">4. Durées de conservation</a></li>
+        <li><a href="#article-5">5. Vos droits</a></li>
+      </ol>
+    </nav>
+
+    <section class="article" id="article-1">
+      <h2><span class="num">01</span> Responsables du traitement et données collectées</h2>
+      <p>Les responsables du traitement de vos données sont Malo Hamieau et Antoine Baudoin, éditeurs de TIZH. Contact : <a class="email" href="#"></a>. TIZH collecte uniquement les données nécessaires au fonctionnement de l'application, sans publicité ni revente.</p>
     <div class="table-wrap">
       <table>
         <tr><th>Catégorie</th><th>Données</th><th>Origine</th></tr>
@@ -42,9 +62,10 @@
     </div>
     <p><strong>Localisation.</strong> Votre position est utilisée sur votre téléphone pour calculer la distance des activités et centrer la carte. Elle n'est utilisée que lorsque l'application est ouverte et n'est pas enregistrée sur nos serveurs. Exception : si vous choisissez « Placer l'activité à ma position actuelle », ces coordonnées deviennent le lieu de l'activité et sont visibles par les autres utilisateurs.</p>
     <p><strong>Données de santé.</strong> TIZH ne vous demande aucune donnée de santé et ne vous demande jamais si vous êtes en situation de handicap. Nous vous recommandons de ne pas en mentionner dans vos messages ou descriptions.</p>
-
-    <h2>Article 2 — Finalités et bases légales</h2>
-    <p>Chaque traitement repose sur une base légale prévue par le Règlement général sur la protection des données (RGPD).</p>
+    </section>
+    <section class="article" id="article-2">
+      <h2><span class="num">02</span> Finalités et bases légales</h2>
+      <p>Chaque traitement repose sur une base légale prévue par le Règlement général sur la protection des données (RGPD).</p>
     <div class="table-wrap">
       <table>
         <tr><th>Finalité</th><th>Base légale</th></tr>
@@ -58,9 +79,10 @@
       </table>
     </div>
     <p>TIZH ne pratique ni publicité ciblée ni profilage commercial, et ne vend aucune donnée.</p>
-
-    <h2>Article 3 — Destinataires et hébergement des données</h2>
-    <p>Les autres utilisateurs voient votre pseudo, votre prénom, votre photo, votre ville, vos médailles, votre niveau de fair-play et votre nombre d'amis. Ils voient vos activités et votre graphique selon votre réglage « Qui peut voir mes activités » (tout le monde, vos amis ou personne). Votre adresse e-mail et votre nom de famille ne sont pas affichés dans l'application.</p>
+    </section>
+    <section class="article" id="article-3">
+      <h2><span class="num">03</span> Destinataires et hébergement des données</h2>
+      <p>Les autres utilisateurs voient votre pseudo, votre prénom, votre photo, votre ville, vos médailles, votre niveau de fair-play et votre nombre d'amis. Ils voient vos activités et votre graphique selon votre réglage « Qui peut voir mes activités » (tout le monde, vos amis ou personne). Votre adresse e-mail et votre nom de famille ne sont pas affichés dans l'application.</p>
     <p>Selon les cas : l'organisateur d'une activité voit la liste de ses participants ; les membres d'un club voient les autres membres et la discussion du club ; un message privé n'est visible que par son expéditeur et son destinataire.</p>
     <p>L'équipe TIZH (Malo Hamieau et Antoine Baudoin) n'accède aux données que lorsque cela est nécessaire : traitement d'un signalement, réponse à une demande, correction d'un problème technique.</p>
     <p><strong>Prestataires.</strong></p>
@@ -73,9 +95,10 @@
     </div>
     <p><strong>Transferts hors de l'Union européenne.</strong> Les données sont stockées en Irlande. Supabase et ses propres prestataires peuvent y accéder depuis l'extérieur de l'Union européenne, notamment pour des opérations de maintenance. Ces accès sont encadrés par l'accord de traitement des données de Supabase, qui intègre les clauses contractuelles types de la Commission européenne.</p>
     <p>Vos données ne sont transmises à aucun autre tiers, sauf sur demande légale d'une autorité.</p>
-
-    <h2>Article 4 — Durées de conservation</h2>
-    <div class="table-wrap">
+    </section>
+    <section class="article" id="article-4">
+      <h2><span class="num">04</span> Durées de conservation</h2>
+      <div class="table-wrap">
       <table>
         <tr><th>Données</th><th>Durée de conservation</th></tr>
         <tr><td>Compte, profil, activités, clubs et messages</td><td>Pendant toute la durée d'existence du compte ; effacés dès la suppression du compte</td></tr>
@@ -87,9 +110,10 @@
     </div>
     <p>Lorsque vous supprimez votre compte, les messages que vous avez envoyés disparaissent également des conversations de vos interlocuteurs. Voir la page <a href="suppression-compte.html">Supprimer mon compte</a>.</p>
     <p>Sur votre téléphone, l'application conserve votre session de connexion, votre langue, vos réglages, la dernière adresse e-mail utilisée et votre événement en cours de préparation. Ces données sont nécessaires au fonctionnement de l'application, restent sur votre téléphone et sont effacées si vous désinstallez TIZH. L'application n'utilise ni cookie ni traceur publicitaire.</p>
-
-    <h2>Article 5 — Vos droits, sécurité, mineurs et contact</h2>
-    <p><strong>Vos droits.</strong> Vous pouvez à tout moment :</p>
+    </section>
+    <section class="article" id="article-5">
+      <h2><span class="num">05</span> Vos droits, sécurité, mineurs et contact</h2>
+      <p><strong>Vos droits.</strong> Vous pouvez à tout moment :</p>
     <ul>
       <li>accéder à vos données et en obtenir une copie dans un format lisible (portabilité) ;</li>
       <li>les rectifier, directement dans votre profil ou en nous contactant ;</li>
@@ -103,10 +127,13 @@
     <p><strong>Mineurs.</strong> TIZH est accessible dès 15 ans, âge à partir duquel une personne peut consentir seule au traitement de ses données en France. Les comptes de personnes de moins de 15 ans sont supprimés dès que nous en avons connaissance.</p>
     <p><strong>Modifications.</strong> Vous êtes informé dans l'application avant toute modification importante de la présente politique.</p>
     <p><strong>Contact.</strong> Pour toute question relative à vos données : <a class="email" href="#"></a>.</p>
+    </section>
   </main>
 
   <footer>
-    © <span class="annee"></span> TIZH — <a href="cgu.html">CGU</a>
+    <img src="logo-rond.png" alt="">
+    © <span class="annee"></span> TIZH — Malo Hamieau et Antoine Baudoin
+    <div class="liens"><a href="cgu.html">CGU</a></div>
   </footer>
 
   <script src="site.js"></script>
