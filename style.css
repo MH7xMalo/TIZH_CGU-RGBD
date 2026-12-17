@@ -24,7 +24,13 @@ body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   color: var(--texte);
-  background: var(--fond);
+  background-color: var(--fond);
+  background-image:
+    radial-gradient(520px 520px at -120px 420px, rgba(184, 25, 90, 0.10), transparent 70%),
+    radial-gradient(560px 560px at calc(100% + 140px) 760px, rgba(255, 158, 196, 0.22), transparent 70%),
+    radial-gradient(480px 480px at -80px calc(100% - 200px), rgba(255, 158, 196, 0.18), transparent 70%),
+    radial-gradient(520px 520px at calc(100% + 100px) calc(100% - 120px), rgba(119, 12, 56, 0.08), transparent 70%);
+  background-repeat: no-repeat;
   line-height: 1.7;
   font-size: 17px;
   -webkit-font-smoothing: antialiased;
