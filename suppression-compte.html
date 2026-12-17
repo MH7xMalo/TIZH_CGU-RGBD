@@ -4,7 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>TIZH — Supprimer mon compte</title>
-  <meta name="description" content="Comment supprimer ton compte TIZH et les données associées.">
+  <meta name="description" content="TIZH, l'application pour trouver, créer et rejoindre des activités sportives près de chez vous.">
+  <link rel="canonical" href="https://tizh.app/suppression-compte.html">
+  <link rel="alternate" hreflang="fr" href="https://tizh.app/suppression-compte.html">
+  <link rel="alternate" hreflang="en" href="https://tizh.app/en/suppression-compte.html">
+  <link rel="alternate" hreflang="es" href="https://tizh.app/es/suppression-compte.html">
+  <link rel="alternate" hreflang="de" href="https://tizh.app/de/suppression-compte.html">
+  <link rel="alternate" hreflang="nl" href="https://tizh.app/nl/suppression-compte.html">
+  <link rel="alternate" hreflang="x-default" href="https://tizh.app/suppression-compte.html">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -15,6 +22,22 @@
   <header>
     <div class="barre">
       <a class="logo" href="index.html"><img src="logo-rond.png" alt=""> TIZH</a>
+      <div class="outils">
+      <details class="langue">
+        <summary aria-label="Langue : Français">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.7 5.7 3.7 9s-1.2 6.3-3.7 9c-2.5-2.7-3.7-5.7-3.7-9S9.5 5.7 12 3z"/></svg>
+          FR
+          <svg class="fleche" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <div class="menu-langues">
+          <a href="suppression-compte.html" hreflang="fr" lang="fr" aria-current="true">Français <span>FR</span></a>
+          <a href="en/suppression-compte.html" hreflang="en" lang="en">English <span>EN</span></a>
+          <a href="es/suppression-compte.html" hreflang="es" lang="es">Español <span>ES</span></a>
+          <a href="de/suppression-compte.html" hreflang="de" lang="de">Deutsch <span>DE</span></a>
+          <a href="nl/suppression-compte.html" hreflang="nl" lang="nl">Nederlands <span>NL</span></a>
+        </div>
+      </details>
+      </div>
     </div>
   </header>
 
@@ -114,115 +137,8 @@
   </footer>
 
   <script src="site.js"></script>
+  <script>window.T = {"connexion": "Connexion…", "identifiants": "E-mail ou mot de passe incorrect.", "annule": "Suppression annulée. Ton compte n'a pas été modifié.", "enCours": "Suppression en cours…", "echec": "La suppression n'a pas fonctionné. Réessaie plus tard ou écris-nous à {email}.", "supprime": "Ton compte TIZH et tes données ont été supprimés. Tu peux désinstaller l'application.", "envoi": "Envoi…", "envoiEchec": "L'envoi n'a pas fonctionné. Réessaie dans quelques minutes.", "envoiOk": "Si un compte TIZH existe avec cette adresse, tu vas recevoir un e-mail avec un lien pour choisir un nouveau mot de passe. Pense à vérifier tes spams."};</script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script>
-    // ---------- Suppression en ligne ----------
-    var client = supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, {
-      auth: { flowType: "implicit", persistSession: false, autoRefreshToken: false }
-    });
-
-    var formConnexion = document.getElementById("form-connexion");
-    var etapeConfirmation = document.getElementById("etape-confirmation");
-    var btnConnexion = document.getElementById("btn-connexion");
-    var btnSupprimer = document.getElementById("btn-supprimer");
-    var btnAnnuler = document.getElementById("btn-annuler");
-    var message = document.getElementById("message");
-
-    function afficher(texte, type) {
-      message.textContent = texte;
-      message.className = "message" + (type ? " " + type : "");
-    }
-
-    formConnexion.addEventListener("submit", async function (e) {
-      e.preventDefault();
-      afficher("");
-      btnConnexion.disabled = true;
-      btnConnexion.textContent = "Connexion…";
-
-      var res = await client.auth.signInWithPassword({
-        email: document.getElementById("email").value.trim(),
-        password: document.getElementById("mdp").value
-      });
-
-      btnConnexion.disabled = false;
-      btnConnexion.textContent = "Continuer";
-
-      if (res.error) {
-        afficher("E-mail ou mot de passe incorrect.", "erreur");
-        return;
-      }
-
-      document.getElementById("email-connecte").textContent = res.data.user.email;
-      formConnexion.classList.add("cache");
-      etapeConfirmation.classList.remove("cache");
-    });
-
-    btnAnnuler.addEventListener("click", async function () {
-      await client.auth.signOut();
-      document.getElementById("mdp").value = "";
-      etapeConfirmation.classList.add("cache");
-      formConnexion.classList.remove("cache");
-      afficher("Suppression annulée. Ton compte n'a pas été modifié.");
-    });
-
-    btnSupprimer.addEventListener("click", async function () {
-      btnSupprimer.disabled = true;
-      btnAnnuler.disabled = true;
-      btnSupprimer.textContent = "Suppression en cours…";
-      afficher("");
-
-      var res = await client.functions.invoke("delete-account");
-
-      if (res.error) {
-        btnSupprimer.disabled = false;
-        btnAnnuler.disabled = false;
-        btnSupprimer.textContent = "Supprimer définitivement mon compte";
-        afficher("La suppression n'a pas fonctionné. Réessaie plus tard ou écris-nous à " + CONTACT_EMAIL + ".", "erreur");
-        return;
-      }
-
-      await client.auth.signOut();
-      etapeConfirmation.classList.add("cache");
-      afficher("Ton compte TIZH et tes données ont été supprimés. Tu peux désinstaller l'application.", "succes");
-    });
-
-    // ---------- Mot de passe oublié ----------
-    var formOubli = document.getElementById("form-oubli");
-    var btnOubli = document.getElementById("btn-oubli");
-
-    document.getElementById("lien-oubli").addEventListener("click", function (e) {
-      e.preventDefault();
-      afficher("");
-      document.getElementById("email-oubli").value = document.getElementById("email").value;
-      formConnexion.classList.add("cache");
-      formOubli.classList.remove("cache");
-    });
-
-    document.getElementById("btn-retour").addEventListener("click", function () {
-      afficher("");
-      formOubli.classList.add("cache");
-      formConnexion.classList.remove("cache");
-    });
-
-    formOubli.addEventListener("submit", async function (e) {
-      e.preventDefault();
-      btnOubli.disabled = true;
-      btnOubli.textContent = "Envoi…";
-
-      var res = await client.auth.resetPasswordForEmail(
-        document.getElementById("email-oubli").value.trim(),
-        { redirectTo: new URL("nouveau-mot-de-passe.html", window.location.href).href }
-      );
-
-      btnOubli.disabled = false;
-      btnOubli.textContent = "Recevoir le lien";
-
-      if (res.error) {
-        afficher("L'envoi n'a pas fonctionné. Réessaie dans quelques minutes.", "erreur");
-        return;
-      }
-      afficher("Si un compte TIZH existe avec cette adresse, tu vas recevoir un e-mail avec un lien pour choisir un nouveau mot de passe. Pense à vérifier tes spams.", "succes");
-    });
-  </script>
+  <script src="suppression.js"></script>
 </body>
 </html>
