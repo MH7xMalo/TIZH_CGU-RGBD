@@ -27,9 +27,9 @@ body {
   background-color: var(--fond);
   background-image:
     radial-gradient(520px 520px at -120px 420px, rgba(184, 25, 90, 0.10), transparent 70%),
-    radial-gradient(560px 560px at calc(100% + 140px) 760px, rgba(255, 158, 196, 0.22), transparent 70%),
+    radial-gradient(560px 560px at calc(100% + 140px) 760px, rgba(120, 160, 235, 0.16), transparent 70%),
     radial-gradient(480px 480px at -80px calc(100% - 200px), rgba(255, 158, 196, 0.18), transparent 70%),
-    radial-gradient(520px 520px at calc(100% + 100px) calc(100% - 120px), rgba(119, 12, 56, 0.08), transparent 70%);
+    radial-gradient(520px 520px at calc(100% + 100px) calc(100% - 120px), rgba(60, 111, 209, 0.10), transparent 70%);
   background-repeat: no-repeat;
   line-height: 1.7;
   font-size: 17px;
@@ -461,3 +461,65 @@ footer .liens { margin-top: 6px; }
 
 .article .formulaire { box-shadow: none; background: var(--fond); border: 1px solid var(--bord); margin-bottom: 0; }
 .article .formulaire input { background: #fff; }
+
+/* ---------- Décor des bandes latérales (grands écrans) ---------- */
+body::before,
+body::after,
+main::before,
+main::after {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* grand arc framboise à gauche */
+body::before {
+  width: 620px;
+  height: 620px;
+  left: -380px;
+  top: 220px;
+  border-radius: 50%;
+  border: 38px solid #B8195A;
+  opacity: 0.10;
+}
+
+/* grand arc bleu (rappel du fond de l'app) à droite */
+body::after {
+  width: 720px;
+  height: 720px;
+  right: -440px;
+  top: 420px;
+  border-radius: 50%;
+  border: 38px solid #3C6FD1;
+  opacity: 0.10;
+}
+
+/* petits losanges : rose à gauche, bleu à droite */
+main::before {
+  width: 46px;
+  height: 46px;
+  left: 7%;
+  top: 72%;
+  background: #FF9EC4;
+  transform: rotate(45deg);
+  opacity: 0.5;
+}
+
+main::after {
+  width: 34px;
+  height: 34px;
+  right: 9%;
+  top: 58%;
+  background: #3C6FD1;
+  transform: rotate(45deg);
+  opacity: 0.35;
+}
+
+@media (max-width: 1100px) {
+  body::before, body::after, main::before, main::after { display: none; }
+}
+
+/* pied de page toujours en bas, même sur une page courte */
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1 0 auto; width: 100%; }
