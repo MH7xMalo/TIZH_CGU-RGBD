@@ -3,84 +3,108 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TIZH — Informations légales</title>
-  <meta name="description" content="TIZH, l'application pour trouver, créer et rejoindre des activités sportives près de chez vous.">
-  <link rel="canonical" href="https://tizh.app/">
-  <link rel="alternate" hreflang="fr" href="https://tizh.app/">
-  <link rel="alternate" hreflang="en" href="https://tizh.app/en/">
-  <link rel="alternate" hreflang="es" href="https://tizh.app/es/">
-  <link rel="alternate" hreflang="de" href="https://tizh.app/de/">
-  <link rel="alternate" hreflang="nl" href="https://tizh.app/nl/">
-  <link rel="alternate" hreflang="x-default" href="https://tizh.app/">
-  <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <title>Télécharger TIZH</title>
+  <meta name="description" content="Téléchargez l'application TIZH sur l'App Store ou Google Play.">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <meta name="theme-color" content="#770C38">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    // ============================================================
+    //  À REMPLIR quand l'app sera publiée sur les stores.
+    //  Tant qu'un lien est vide, la page affiche « Bientôt disponible ».
+    // ============================================================
+    var APP_STORE_URL  = "";   // ex. : "https://apps.apple.com/app/id1234567890"
+    var PLAY_STORE_URL = "";   // ex. : "https://play.google.com/store/apps/details?id=app.tizh"
+    // ============================================================
+
+    // Redirection immédiate, avant même l'affichage de la page
+    (function () {
+      var ua = navigator.userAgent || "";
+      var ios = /iPhone|iPad|iPod/i.test(ua) ||
+                (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1); // iPad récent
+      var android = /Android/i.test(ua);
+      var cible = ios ? APP_STORE_URL : (android ? PLAY_STORE_URL : "");
+      if (cible) window.location.replace(cible);
+    })();
+  </script>
 </head>
 <body>
   <header>
     <div class="barre">
-      <a class="logo" href="index.html"><img src="logo-rond.png" alt=""> TIZH</a>
-      <div class="outils">
-      <details class="langue">
-        <summary aria-label="Langue : Français">
-          <svg class="drapeau" aria-hidden="true" width="21" height="14" viewBox="0 0 750 500"><rect width="750" height="500" fill="#fff"/><rect width="250" height="500" fill="#002654"/><rect x="500" width="250" height="500" fill="#CE1126"/></svg>
-          <svg class="fleche" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-        </summary>
-        <div class="menu-langues">
-          <a href="index.html" hreflang="fr" lang="fr" aria-current="true"><svg class="drapeau" aria-hidden="true" width="21" height="14" viewBox="0 0 750 500"><rect width="750" height="500" fill="#fff"/><rect width="250" height="500" fill="#002654"/><rect x="500" width="250" height="500" fill="#CE1126"/></svg> Français</a>
-          <a href="en/index.html" hreflang="en" lang="en"><svg class="drapeau" aria-hidden="true" width="21" height="14" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice"><clipPath id="uj1"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><rect width="60" height="30" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#uj1)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg> English</a>
-          <a href="es/index.html" hreflang="es" lang="es"><svg class="drapeau" aria-hidden="true" width="21" height="14" viewBox="0 0 750 500"><rect width="750" height="500" fill="#AA151B"/><rect y="125" width="750" height="250" fill="#F1BF00"/><g stroke="#5a5a5a" stroke-width="3"><rect x="168" y="168" width="22" height="150" fill="#ddd"/><rect x="310" y="168" width="22" height="150" fill="#ddd"/><rect x="160" y="158" width="38" height="14" fill="#C8B100"/><rect x="302" y="158" width="38" height="14" fill="#C8B100"/><rect x="160" y="314" width="38" height="12" fill="#C8B100"/><rect x="302" y="314" width="38" height="12" fill="#C8B100"/><path d="M160 235h38v22h-38zM302 235h38v22h-38z" fill="#AA151B"/><path d="M208 150 Q215 118 250 112 Q285 118 292 150 Z" fill="#C8B100"/><path d="M212 150h76v12h-76z" fill="#AA151B"/><path d="M208 162h84v90q0 58-42 64q-42-6-42-64z" fill="#AA151B"/></g><path d="M250 162h42v52h-42z" fill="#fff"/><path d="M208 214h42v38q0 50 0 64q-42-6-42-64z" fill="#C8B100"/><path d="M217 214v80M229 214v92M241 214v100" stroke="#AA151B" stroke-width="7"/><path d="M250 214h42v38q0 58-42 64z" fill="#AA151B"/><path d="M262 230l18 18l-18 18l-18-18z" fill="none" stroke="#C8B100" stroke-width="6"/><rect x="218" y="174" width="22" height="26" fill="#C8B100"/><circle cx="271" cy="188" r="11" fill="#7B2C82"/><ellipse cx="250" cy="236" rx="12" ry="15" fill="#005BBF" stroke="#C8B100" stroke-width="4"/></svg> Español</a>
-          <a href="de/index.html" hreflang="de" lang="de"><svg class="drapeau" aria-hidden="true" width="21" height="14" viewBox="0 0 750 500"><rect width="750" height="500" fill="#FFCE00"/><rect width="750" height="167" fill="#000"/><rect y="167" width="750" height="167" fill="#DD0000"/></svg> Deutsch</a>
-          <a href="nl/index.html" hreflang="nl" lang="nl"><svg class="drapeau" aria-hidden="true" width="21" height="14" viewBox="0 0 750 500"><rect width="750" height="500" fill="#21468B"/><rect width="750" height="167" fill="#AE1C28"/><rect y="167" width="750" height="167" fill="#fff"/></svg> Nederlands</a>
-        </div>
-      </details>
-      </div>
+      <a class="logo" href="../index.html"><img src="../logo-rond.png" alt=""> TIZH</a>
     </div>
   </header>
 
   <section class="hero">
     <div class="hero-contenu">
       <div>
-        <span class="etiquette">L'app sport</span>
-        <h1>Le sport, c'est mieux ensemble.</h1>
-        <p>TIZH vous aide à trouver, créer et rejoindre des activités sportives, des tournois, des événements et des clubs près de chez vous.</p>
+        <span class="etiquette" id="t-etiquette">L'app sport</span>
+        <h1 id="t-titre">Télécharger TIZH</h1>
+        <p id="t-intro">Trouvez, créez et rejoignez des activités sportives près de chez vous.</p>
       </div>
+      <img class="hero-avatar" src="../cantar-avatar.png" alt="Cantar, la mascotte de TIZH">
     </div>
   </section>
 
   <main class="remonte">
-    <div class="cartes">
-      <a href="cgu.html">
-        <span class="icone"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B8195A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span>
-        <b>Conditions d'utilisation</b>
-        <span class="texte">Les règles d'utilisation de l'application.</span>
-      </a>
-      <a href="confidentialite.html">
-        <span class="icone"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B8195A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
-        <b>Confidentialité</b>
-        <span class="texte">Quelles données nous collectons, pourquoi, et vos droits.</span>
-      </a>
-      <a href="suppression-compte.html">
-        <span class="icone"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B8195A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="4"/><path d="M3 21c1-4 3.5-6 7-6 1.6 0 3 .4 4.1 1.2M16 17l5 5M21 17l-5 5"/></svg></span>
-        <b>Supprimer mon compte</b>
-        <span class="texte">Comment supprimer votre compte TIZH et vos données.</span>
-      </a>
-    </div>
-
-    <div class="encadre">
-      <img src="cantar-avatar.png" alt="">
-      <span>Une question ? Cantar transmet tout à l'équipe : écrivez-nous à <a class="email" href="#"></a>.</span>
+    <div class="article" style="text-align:center">
+      <p id="t-choix" style="margin-top:0">Choisissez votre store :</p>
+      <div class="stores">
+        <a class="bouton store" id="lien-apple" href="#">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>
+          <span><small id="t-iphone">Sur iPhone et iPad</small>App Store</span>
+        </a>
+        <a class="bouton store" id="lien-google" href="#">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>
+          <span><small id="t-android">Sur Android</small>Google Play</span>
+        </a>
+      </div>
+      <p id="t-bientot" class="message cache" style="margin-top:18px">TIZH arrive bientôt sur les stores. Revenez très vite !</p>
     </div>
   </main>
 
   <footer>
-    <img src="logo-rond.png" alt="">
-    © <span class="annee"></span> TIZH — Malo Hamieau et Antoine Baudoin
-    <div class="liens"><a href="cgu.html">CGU</a> · <a href="confidentialite.html">Confidentialité</a></div>
+    <img src="../logo-rond.png" alt="">
+    © <span class="annee"></span> TIZH
   </footer>
 
-  <script src="site.js"></script>
+  <style>
+    .stores { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .bouton.store { display: inline-flex; align-items: center; gap: 12px; min-width: 210px; padding: 12px 22px; text-align: left; }
+    .bouton.store span { display: flex; flex-direction: column; line-height: 1.2; font-size: 18px; }
+    .bouton.store small { font-size: 12px; font-weight: 600; opacity: .85; }
+    .bouton.store.inactif { opacity: .45; pointer-events: none; box-shadow: none; }
+  </style>
+
+  <script>
+    // Textes dans la langue du téléphone (français par défaut)
+    var TEXTES = {
+      en: { etiquette: "The sports app", titre: "Download TIZH", intro: "Find, create and join sports activities near you.", choix: "Choose your store:", iphone: "On iPhone and iPad", android: "On Android", bientot: "TIZH is coming soon to the stores. Check back soon!" },
+      es: { etiquette: "La app de deporte", titre: "Descarga TIZH", intro: "Encuentra, crea y únete a actividades deportivas cerca de ti.", choix: "Elige tu tienda:", iphone: "En iPhone y iPad", android: "En Android", bientot: "TIZH llegará pronto a las tiendas. ¡Vuelve pronto!" },
+      de: { etiquette: "Die Sport-App", titre: "TIZH herunterladen", intro: "Finde, erstelle und besuche Sportaktivitäten in deiner Nähe.", choix: "Wähle deinen Store:", iphone: "Für iPhone und iPad", android: "Für Android", bientot: "TIZH kommt bald in die Stores. Schau bald wieder vorbei!" },
+      nl: { etiquette: "De sportapp", titre: "Download TIZH", intro: "Vind, maak en volg sportactiviteiten bij jou in de buurt.", choix: "Kies je store:", iphone: "Op iPhone en iPad", android: "Op Android", bientot: "TIZH komt binnenkort naar de stores. Kom snel terug!" }
+    };
+    var langue = (navigator.language || "fr").slice(0, 2).toLowerCase();
+    var t = TEXTES[langue];
+    if (t) {
+      document.documentElement.lang = langue;
+      document.title = t.titre;
+      Object.keys(t).forEach(function (k) {
+        var el = document.getElementById("t-" + k);
+        if (el) el.textContent = t[k];
+      });
+    }
+
+    // Boutons : actifs seulement si le lien du store est renseigné
+    var apple = document.getElementById("lien-apple");
+    var google = document.getElementById("lien-google");
+    if (APP_STORE_URL) apple.href = APP_STORE_URL; else apple.classList.add("inactif");
+    if (PLAY_STORE_URL) google.href = PLAY_STORE_URL; else google.classList.add("inactif");
+    if (!APP_STORE_URL || !PLAY_STORE_URL) document.getElementById("t-bientot").classList.remove("cache");
+
+    document.querySelectorAll(".annee").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+  </script>
 </body>
 </html>
